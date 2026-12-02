@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://about-ayub.vercel.app/sitemap.xml
