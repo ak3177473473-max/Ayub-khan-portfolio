@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://about-ayub.vercel.app/sitemap.xml
+Sitemap: https://ayubkhan.my.id/sitemap.xml
